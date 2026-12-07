@@ -573,6 +573,82 @@ kneeraise:{n:'Knieheben im Hang',m:'Unterer Bauch',s:3,r:[12,15],rest:45,u:'bw',
  t:['Knie zur Brust ziehen und das Becken einrollen.','Langsam ablassen, nicht schwingen.','Leichter als gestrecktes Beinheben – gut zum Einstieg.'],x:'Nur die Oberschenkel heben.'},
 captain:{n:'Beinheben am Dipständer',m:'Unterer Bauch · Hüftbeuger',s:3,r:[10,15],rest:45,u:'bw',inc:0,a:'legraise',eq:'',core:1,g:'Bauch',
  t:['Unterarme auf den Polstern, Rücken an der Lehne.','Beine heben und Becken einrollen.','Kontrolliert ablassen.'],x:'Hohlkreuz und Schwung.'},
+declbench:{n:'Negativ-Bankdrücken (Langhantel)',m:'Untere Brust · Trizeps',s:3,r:[6,10],rest:150,u:'kg',inc:2.5,wu:[[.4,10],[.7,5]],a:'bench',eq:'bar',g:'Brust',main:1,
+ t:['Bank ca. 15–20° abwärts, Beine fest eingehakt.','Stange zur unteren Brust führen.','Kontrolliert absenken, nicht abfedern.'],x:'Stange prallt von der Brust ab.'},
+hammerpress:{n:'Brustpresse (Hammer Strength, Plate-loaded)',m:'Brust · Trizeps',s:3,r:[8,12],rest:120,u:'kg',inc:2.5,wu:[[.5,10]],a:'chest',eq:'handle',g:'Brust',main:1,
+ t:['Griffe auf Höhe der mittleren Brust.','Schulterblätter zurück, Brust raus.','Auch einarmig möglich – gut gegen Seitenunterschiede.'],x:'Schultern rollen nach vorn.'},
+pushup:{n:'Liegestütze (ggf. mit Gewichtsweste)',m:'Brust · Trizeps · Rumpf',s:3,r:[10,20],rest:90,u:'bw',inc:2.5,a:'pushup',eq:'',g:'Brust',
+ t:['Hände etwas breiter als schulterbreit, Körper wie ein Brett.','Brust bis knapp über den Boden.','Wird es zu leicht: Weste oder Scheibe auf den Rücken.'],x:'Hüfte hängt durch.'},
+incmach:{n:'Schrägbankpresse (Maschine)',m:'Obere Brust',s:3,r:[8,12],rest:120,u:'kg',inc:2.5,wu:[[.5,10]],a:'incline',eq:'handle',g:'Brust',
+ t:['Sitz so, dass die Griffe auf Höhe der oberen Brust starten.','Langsam zurück bis zur Dehnung.','Oben nicht ganz durchstrecken.'],x:'Rücken löst sich vom Polster.'},
+lowcablefly:{n:'Cable Crossover von unten nach oben',m:'Obere Brust',s:3,r:[12,15],rest:75,u:'kg',inc:2.5,a:'fly',eq:'cable',an:[[12,150],[188,150]],g:'Brust',
+ t:['Rollen ganz unten, ein Schritt nach vorn.','In einem Bogen nach oben auf Kinnhöhe führen.','Oben 1 s zusammendrücken.'],x:'Arme beugen und drücken statt Bogen.'},
+incdbfly:{n:'Schrägbank-Fliegende (Kurzhantel)',m:'Obere Brust – Dehnung',s:3,r:[10,12],rest:90,u:'kg',inc:2,a:'fly',eq:'db',g:'Brust',
+ t:['Bank 30°, Arme leicht gebeugt.','Weit nach außen absenken, Dehnung spüren.','Oben nicht zusammenschlagen.'],x:'Zu schwer – Bewegung wird zum Drücken.'},
+landmine:{n:'Landmine Press (stehend)',m:'Vordere Schulter · obere Brust',s:3,r:[8,12],rest:120,u:'kg',inc:2.5,a:'ohpStand',eq:'bar',g:'Schultern',
+ t:['Stangenende auf Schulterhöhe, leicht nach vorn lehnen.','Schräg nach oben-vorn drücken.','Schulterfreundliche Alternative zum Schulterdrücken. Zahl je Seite bei einarmig.'],x:'Hohlkreuz beim Drücken.'},
+seatbbohp:{n:'Schulterdrücken sitzend (Langhantel)',m:'Vordere & seitliche Schulter · Trizeps',s:3,r:[6,10],rest:150,u:'kg',inc:2.5,wu:[[.4,10],[.7,4]],a:'ohp',eq:'bar',g:'Schultern',main:1,
+ t:['Rücken fest an der Lehne, Stange vor dem Gesicht.','Bis Kinnhöhe absenken.','Kopf beim Drücken leicht nach vorn „durch das Fenster“.'],x:'Weit ins Hohlkreuz drücken.'},
+leaninlat:{n:'Seitheben einarmig angelehnt',m:'Seitliche Schulter',s:3,r:[12,15],rest:60,u:'kg',inc:1,a:'lateral',eq:'db',g:'Schultern',
+ t:['An einer Stange festhalten und leicht zur Seite lehnen.','So bleibt auch unten Spannung auf dem Muskel.','Zahl gilt pro Seite.'],x:'Schwung aus dem Oberkörper.'},
+uprightrow:{n:'Aufrechtes Rudern (Kabel, breiter Griff)',m:'Seitliche Schulter · Trapez',s:3,r:[10,15],rest:60,u:'kg',inc:2.5,a:'upright',eq:'cable',an:[[104,150]],g:'Schultern',
+ t:['Griff breiter als schulterbreit.','Ellbogen führen, nur bis Brusthöhe ziehen.','Bei Schulterschmerzen lieber Seitheben wählen.'],x:'Eng greifen und bis zum Kinn ziehen.'},
+dbskull:{n:'Kurzhantel-Stirndrücken (liegend)',m:'Trizeps',s:3,r:[10,12],rest:75,u:'kg',inc:2,a:'skull',eq:'db',g:'Trizeps',
+ t:['Neutraler Griff, Handflächen zueinander.','Hanteln neben den Kopf absenken.','Oberarme bleiben ruhig.'],x:'Ellbogen öffnen sich nach außen.'},
+ezohext:{n:'SZ-Trizepsdrücken über Kopf (sitzend)',m:'Trizeps – langer Kopf',s:3,r:[8,12],rest:90,u:'kg',inc:2.5,a:'ohext',eq:'bar',g:'Trizeps',
+ t:['Sitzend mit Rückenlehne, SZ hinter den Kopf.','Ellbogen zeigen nach vorn-oben.','Volle Dehnung unten.'],x:'Ellbogen gehen weit auseinander.'},
+closebench:{n:'Enges Bankdrücken',m:'Trizeps · Brust',s:3,r:[6,10],rest:150,u:'kg',inc:2.5,wu:[[.5,8],[.75,4]],a:'bench',eq:'bar',g:'Trizeps',main:1,
+ t:['Griff etwa schulterbreit, nicht enger.','Ellbogen nah am Körper führen.','Stange zur unteren Brust.'],x:'Zu enger Griff – belastet die Handgelenke.'},
+chinup:{n:'Klimmzüge (Untergriff)',m:'Latissimus · Bizeps',s:4,r:[6,10],rest:150,u:'bw',inc:2.5,wt:[['Latzug leicht',10]],a:'pullup',eq:'',g:'Rücken',main:1,
+ t:['Untergriff schulterbreit.','Brust zur Stange, Schulterblätter nach unten.','Kontrolliert in den vollen Hang.'],x:'Halbe Wiederholungen ohne Strecken.'},
+closepull:{n:'Latzug (enger Neutralgriff)',m:'Latissimus · untere Lat-Fasern',s:4,r:[8,12],rest:120,u:'kg',inc:2.5,wu:[[.5,10]],a:'pulldown',eq:'cable',an:[[106,-14]],g:'Rücken',main:1,
+ t:['V-Griff, leicht zurückgelehnt.','Griff zur unteren Brust ziehen.','Oben weit nach oben dehnen lassen.'],x:'Mit dem Oberkörper nach hinten schwingen.'},
+singlelat:{n:'Einarmiger Latzug (Kabel)',m:'Latissimus',s:3,r:[10,12],rest:75,u:'kg',inc:2.5,a:'pulldown',eq:'cable',an:[[106,-14]],g:'Rücken',
+ t:['Kniend oder sitzend, Griff von oben.','Ellbogen Richtung Hüfte ziehen.','Zahl gilt pro Seite.'],x:'Oberkörper dreht weg.'},
+pullover:{n:'Kabel-Pullover (gestreckte Arme)',m:'Latissimus – Isolation',s:3,r:[12,15],rest:75,u:'kg',inc:2.5,a:'pullover',eq:'cable',an:[[150,-14]],g:'Rücken',
+ t:['Leicht vorgebeugt, Arme fast gestreckt.','Stange oder Seil in einem Bogen zu den Oberschenkeln.','Oben die Lats dehnen lassen.'],x:'Arme beugen und drücken wie beim Trizepsdrücken.'},
+singlecablerow:{n:'Einarmiges Kabelrudern',m:'Latissimus · Rückenmitte',s:3,r:[10,12],rest:75,u:'kg',inc:2.5,a:'cablerow',eq:'cable',an:[[186,112]],g:'Rücken',
+ t:['Leichte Rotation vorn zulassen, hinten Ellbogen zur Hüfte.','Rumpf stabil.','Zahl gilt pro Seite.'],x:'Mit dem Oberkörper zurückreißen.'},
+widecablerow:{n:'Kabelrudern (breiter Griff)',m:'Oberer Rücken · hintere Schulter',s:3,r:[10,12],rest:90,u:'kg',inc:2.5,a:'cablerow',eq:'cable',an:[[186,112]],g:'Rücken',
+ t:['Breite Stange, Ellbogen etwa 45° vom Körper.','Zur unteren Brust ziehen.','Schulterblätter hinten 1 s zusammen.'],x:'Schultern ziehen hoch.'},
+pendlay:{n:'Pendlay Rudern',m:'Rückenmitte · Latissimus',s:3,r:[6,8],rest:150,u:'kg',inc:2.5,wu:[[.4,10],[.7,5]],a:'row',eq:'bar',g:'Rücken',main:1,
+ t:['Oberkörper parallel zum Boden.','Jede Wiederholung vom Boden explosiv zur unteren Brust.','Stange kurz ablegen, Spannung halten.'],x:'Oberkörper richtet sich auf.'},
+meadows:{n:'Meadows Rudern (Landmine, einarmig)',m:'Latissimus · obere Rückenpartie',s:3,r:[8,12],rest:90,u:'kg',inc:2.5,a:'row',eq:'bar',g:'Rücken',
+ t:['Seitlich zum Stangenende, dickes Ende greifen.','Ellbogen hoch und nach hinten ziehen.','Zahl gilt pro Seite.'],x:'Rumpf rotiert stark mit.'},
+cablerevfly:{n:'Reverse Fly am Kabel (überkreuzt)',m:'Hintere Schulter',s:3,r:[12,15],rest:60,u:'kg',inc:1.25,a:'revfly',eq:'cable',an:[[12,40],[188,40]],g:'Schultern',
+ t:['Kabel auf Schulterhöhe, überkreuzt greifen.','Arme seitlich nach hinten öffnen.','Leichtes Gewicht, 1 s halten.'],x:'Mit dem Trapez hochziehen.'},
+proneyt:{n:'Y-Raises auf der Schrägbank',m:'Hintere & untere Schulter · Trapez',s:3,r:[10,15],rest:60,u:'kg',inc:1,a:'revfly',eq:'db',g:'Schultern',
+ t:['Bäuchlings auf 30–45°-Bank.','Arme in Y-Form nach vorn-oben heben, Daumen zeigen nach oben.','Sehr leichte Hanteln reichen.'],x:'Schultern zu den Ohren.'},
+dbcurl:{n:'Kurzhantelcurls stehend (supiniert)',m:'Bizeps',s:3,r:[8,12],rest:75,u:'kg',inc:2,a:'curl',eq:'db',g:'Bizeps',
+ t:['Hantel beim Hochkommen nach außen drehen.','Ellbogen bleiben an der Seite.','Abwechselnd oder gleichzeitig.'],x:'Schwung aus dem Rücken.'},
+machcurl:{n:'Bizepsmaschine',m:'Bizeps',s:3,r:[10,12],rest:75,u:'kg',inc:2.5,a:'curl',eq:'handle',g:'Bizeps',
+ t:['Ellbogen auf Höhe der Drehachse.','Oben 1 s anspannen.','Langsam ablassen bis fast gestreckt.'],x:'Gesäß hebt vom Sitz.'},
+bayesian:{n:'Bayesian Curls (Kabel hinter dem Körper)',m:'Bizeps – langer Kopf, Dehnung',s:3,r:[10,12],rest:75,u:'kg',inc:1.25,a:'curl',eq:'cable',an:[[70,150]],g:'Bizeps',
+ t:['Mit dem Rücken zum Kabel, Arm leicht hinter dem Körper.','Ellbogen bleibt hinten.','Zahl gilt pro Seite.'],x:'Ellbogen wandert nach vorn.'},
+concentration:{n:'Konzentrationscurls',m:'Bizeps – Peak',s:3,r:[10,12],rest:60,u:'kg',inc:1,a:'curl',eq:'db',g:'Bizeps',
+ t:['Sitzend, Ellbogen innen am Oberschenkel.','Oben fest anspannen.','Zahl gilt pro Seite.'],x:'Oberkörper zieht mit.'},
+crosshammer:{n:'Cross-Body-Hammercurls',m:'Brachialis · Unterarm',s:2,r:[10,12],rest:60,u:'kg',inc:2,a:'curl',eq:'db',g:'Bizeps',
+ t:['Hantel diagonal zur gegenüberliegenden Schulter.','Neutraler Griff.','Abwechselnd, Zahl pro Seite.'],x:'Schulter kommt nach vorn.'},
+revcurl:{n:'Reverse Curls (SZ, Obergriff)',m:'Brachioradialis · Unterarm',s:2,r:[10,15],rest:60,u:'kg',inc:2.5,a:'curl',eq:'bar',g:'Bizeps',
+ t:['Obergriff schulterbreit.','Handgelenke gerade halten.','Langsam ablassen.'],x:'Handgelenke knicken ab.'},
+zottman:{n:'Zottman Curls',m:'Bizeps · Unterarm',s:2,r:[8,12],rest:60,u:'kg',inc:1,a:'curl',eq:'db',g:'Bizeps',
+ t:['Hoch im Untergriff.','Oben drehen, im Obergriff langsam ablassen.','Leichter als normale Curls.'],x:'Schnelles Ablassen.'},
+benchdip:{n:'Dips an der Bank (ggf. mit Scheibe)',m:'Trizeps · untere Brust',s:3,r:[10,15],rest:75,u:'bw',inc:2.5,a:'dips',eq:'',g:'Trizeps',
+ t:['Hände hinter dir auf der Bank, Beine gestreckt.','Bis Oberarm parallel absenken.','Schultern unten lassen.'],x:'Zu tief – zieht die Schulter nach vorn.'},
+vbarpushdown:{n:'Trizepsdrücken am Kabel (V-Griff)',m:'Trizeps',s:3,r:[10,12],rest:75,u:'kg',inc:2.5,a:'pushdown',eq:'cable',an:[[150,-8]],g:'Trizeps',
+ t:['Ellbogen fixiert an der Seite.','Unten voll strecken.','Kontrolliert bis 90° zurück.'],x:'Oberkörper lehnt sich drauf.'},
+revpushdown:{n:'Einarmiges Trizepsdrücken (Untergriff)',m:'Trizeps – medialer Kopf',s:3,r:[12,15],rest:60,u:'kg',inc:1.25,a:'pushdown',eq:'cable',an:[[150,-8]],g:'Trizeps',
+ t:['Untergriff, Ellbogen fest an der Seite.','Unten 1 s halten.','Zahl gilt pro Seite.'],x:'Handgelenk knickt ab.'},
+pallof:{n:'Pallof Press (Kabel)',m:'Schräge Bauchmuskeln · Anti-Rotation',s:3,r:[10,12],rest:45,u:'kg',inc:2.5,a:'pallof',eq:'cable',an:[[190,52]],core:1,g:'Bauch',
+ t:['Seitlich zum Kabel, Griff an der Brust.','Arme gerade nach vorn drücken, 2 s halten.','Rumpf darf sich nicht drehen. Zahl je Seite.'],x:'Hüfte dreht zum Kabel.'},
+sideplank:{n:'Seitstütz (je Seite)',m:'Schräge Bauchmuskeln',s:3,r:[30,45],rest:45,u:'sek',inc:5,a:'plank',eq:'',core:1,g:'Bauch',
+ t:['Ellbogen unter der Schulter.','Körper in einer Linie, Hüfte hoch.','Zeit gilt pro Seite.'],x:'Hüfte sinkt ab.'},
+machcrunch:{n:'Bauchmaschine (Crunch)',m:'Gerader Bauchmuskel',s:3,r:[12,15],rest:45,u:'kg',inc:2.5,a:'cablecrunch',eq:'handle',core:1,g:'Bauch',
+ t:['Brust zur Hüfte einrollen.','Nicht aus den Armen ziehen.','Langsam zurück.'],x:'Mit Schwung arbeiten.'},
+hyper45:{n:'45°-Hyperextensions (ggf. mit Scheibe)',m:'Unterer Rücken · Gesäß',s:3,r:[12,15],rest:45,u:'bw',inc:2.5,a:'hyper',eq:'',core:1,g:'Unterer Rücken',
+ t:['Polster knapp unter dem Hüftknochen.','Rücken neutral nach unten und hoch bis zur Linie.','Scheibe vor der Brust für mehr Gewicht.'],x:'Oben überstrecken.'},
+goodmorning:{n:'Good Mornings (leichte Langhantel)',m:'Unterer Rücken · Beinbeuger',s:3,r:[10,12],rest:60,u:'kg',inc:2.5,a:'goodmorning',eq:'bar',core:1,g:'Unterer Rücken',
+ t:['Stange auf dem oberen Rücken, Knie leicht gebeugt.','Hüfte nach hinten schieben, Rücken bleibt gerade.','Leicht starten – Technik vor Gewicht.'],x:'Runder Rücken.'},
 backext:{n:'Rückenstrecker-Maschine',m:'Unterer Rücken',s:3,r:[12,15],rest:45,u:'kg',inc:2.5,a:'hyper',eq:'',core:1,g:'Unterer Rücken',
  t:['Drehachse auf Hüfthöhe einstellen.','Langsam nach hinten bis zur geraden Linie.','Kein Überstrecken.'],x:'Ruckartiges Strecken.'}
 });
@@ -580,13 +656,18 @@ Object.assign(P,{
 pulldown:{v:'s',pr:'<line class="pad" x1="84" y1="118" x2="124" y2="118"/><line class="prop" x1="104" y1="122" x2="104" y2="152"/><circle cx="127" cy="101" r="6" fill="var(--prop)"/>',A:{...SEAT,e:[103,40],w:[106,18]},B:{e:[105,84],w:[110,62]}},
 chest:{v:'s',pr:'<line class="pad" x1="84" y1="118" x2="124" y2="118"/><line class="pad" x1="89" y1="58" x2="89" y2="116"/><line class="prop" x1="104" y1="122" x2="104" y2="152"/>',A:{...SEAT,e:[92,82],w:[112,70]},B:{e:[122,64],w:[144,64]}},
 skull:{v:'s',pr:BENCH,A:{...LY,e:[60,74],w:[40,78]},B:{w:[62,51]}},
+pushup:{v:'s',pr:'',A:{f:[36,150],k:[66,140],p:[96,128],n:[148,108],h:[160,103],s:[144,110],e:[146,130],w:[146,150]},B:{p:[96,138],k:[66,145],n:[148,136],h:[160,131],s:[144,138],e:[124,132],w:[146,150]}},
+upright:{v:'s',pr:'',A:{e:[101,70],w:[104,92]},B:{e:[120,46],w:[108,60]}},
+pullover:{v:'s',pr:'',A:{e:[112,30],w:[122,10]},B:{e:[106,70],w:[110,92]}},
+pallof:{v:'s',pr:'',A:{e:[104,70],w:[116,58]},B:{e:[122,52],w:[144,52]}},
+goodmorning:{v:'s',pr:'',A:{e:[86,60],w:[96,44]},B:{p:[92,98],k:[96,124],f:[100,150],n:[132,65],h:[142,57],s:[129,68],e:[120,84],w:[132,66]}},
 kneeraise:{v:'s',pr:P.legraise.pr,A:{...P.legraise.A},B:{p:[102,90],k:[124,80],f:[118,106]}}
 });
-for(const k of ['pulldown','chest','skull','kneeraise']){P[k].a=poseOf(P[k],0);P[k].b=poseOf(P[k],1)}
-const ALT={bench:['dbbench','machpress','smithbench'],incdb:['incbb','incsmith'],fly:['pecdeck','dbfly'],dbsp:['machsp','arnold'],latraise:['cablelat','machlat'],ohext:['cableohext','skull'],
- pullup:['latpull','neutralpull'],bbrow:['tbar','dbrow'],cablerow:['machrow','dbrow'],revfly:['facepull','dbrevfly'],ezcurl:['bbcurl','cablecurl','preacher'],hammer:['ropehammer','cablecurl'],
- military:['smithohp','dbsp','machsp'],dips:['machdip','machpress'],csrow:['dbrow','machrow','tbar'],cablelat:['latraise','machlat'],facepull:['revfly','dbrevfly'],incurl:['spidercurl','cablecurl'],pushdown:['barpushdown','kickback'],
- hlr:['kneeraise','captain'],cablecrunch:['negcrunch','revcrunch','abwheel'],negcrunch:['cablecrunch','abwheel','revcrunch'],dbrow:['bbrow','tbar','machrow'],abwheel:['plank','cablecrunch'],woodchop:['plank','cablecrunch'],revcrunch:['kneeraise','hlr'],plank:['abwheel','woodchop'],hyper:['backext']};
+for(const k of ['pulldown','chest','skull','kneeraise','pushup','upright','pullover','pallof','goodmorning']){P[k].a=poseOf(P[k],0);P[k].b=poseOf(P[k],1)}
+const ALT={bench:['dbbench','machpress','smithbench','hammerpress','declbench','pushup'],incdb:['incbb','incsmith','incmach','lowcablefly','incdbfly'],fly:['pecdeck','dbfly','lowcablefly','incdbfly'],dbsp:['machsp','arnold','smithohp','seatbbohp','landmine','military'],latraise:['cablelat','machlat','leaninlat','uprightrow'],ohext:['cableohext','skull','dbskull','ezohext','closebench'],
+ pullup:['latpull','neutralpull','chinup','closepull','singlelat','pullover'],bbrow:['tbar','dbrow'],cablerow:['machrow','dbrow','singlecablerow','widecablerow','tbar','bbrow'],revfly:['facepull','dbrevfly','cablerevfly','proneyt'],ezcurl:['bbcurl','dbcurl','cablecurl','preacher','machcurl','bayesian'],hammer:['ropehammer','crosshammer','revcurl','zottman','cablecurl','concentration'],
+ military:['smithohp','seatbbohp','dbsp','machsp','arnold','landmine'],dips:['machdip','benchdip','closebench','declbench','machpress','pushup'],csrow:['dbrow','machrow','tbar','singlecablerow','widecablerow','pendlay'],cablelat:['latraise','machlat','leaninlat','uprightrow'],facepull:['revfly','dbrevfly','cablerevfly','proneyt'],incurl:['spidercurl','bayesian','cablecurl','dbcurl','preacher','concentration'],pushdown:['barpushdown','vbarpushdown','revpushdown','kickback','cableohext','dbskull'],
+ hlr:['kneeraise','captain'],cablecrunch:['negcrunch','revcrunch','abwheel'],negcrunch:['cablecrunch','machcrunch','hlr','kneeraise','captain','abwheel','revcrunch'],dbrow:['bbrow','tbar','machrow','pendlay','meadows','csrow'],abwheel:['plank','cablecrunch'],woodchop:['pallof','sideplank','plank','cablecrunch'],revcrunch:['kneeraise','hlr'],plank:['abwheel','woodchop'],hyper:['backext','hyper45','goodmorning']};
 const CH=(()=>{try{return JSON.parse(localStorage.getItem('ul3.choice')||'{}')}catch(e){return {}}})();
 const pick=(d,id)=>{const c=CH[d]&&CH[d][id];return c&&EX[c]&&(ALT[id]||[]).includes(c)?c:id};
 const dayEx=d=>DAYS[d].ex.map(id=>pick(d,id));
@@ -607,11 +688,11 @@ const rirOf=ex=>{const [a,b]=rirBase(ex);if(deloadOn())return [3,4];const w=cycW
 const nSets=ex=>deloadOn()?Math.max(2,Math.ceil(ex.s*.6)):ex.s;
 const SSP={A:[['latraise','ohext'],['woodchop','negcrunch']],B:[['ezcurl','hammer'],['woodchop','negcrunch']],C:[['incurl','pushdown'],['woodchop','negcrunch']]};
 function ssRole(d,id){if(!PF.ss)return null;for(const [x,y] of SSP[d]||[]){const a=pick(d,x),b=pick(d,y);if(id===a)return {pos:1,mate:b};if(id===b)return {pos:2,mate:a}}return null}
-const BARW={bench:20,military:20,bbrow:20,incbb:20,bbcurl:20,ezcurl:10,preacher:10,skull:10};
+const BARW={declbench:20,closebench:20,seatbbohp:20,pendlay:20,revcurl:10,ezohext:10,bench:20,military:20,bbrow:20,incbb:20,bbcurl:20,ezcurl:10,preacher:10,skull:10};
 const PLATES=[[25,'#e0322c',30],[20,'#1f5ccc',28],[15,'#e8b414',25],[10,'#2f9e44',22],[5,'#eef0f2',18],[2.5,'#e0322c',15],[1.25,'#9aa1aa',13]];
 function plateSplit(total,bar){if(!total||total<=bar)return null;let side=(total-bar)/2;const out=[];for(const [p] of PLATES)while(side>=p-1e-6){out.push(p);side-=p}return {out,rest:Math.round(side*100)/100}}
 
-Object.assign(HL,{negcrunch:['abs'],dbbench:['chest','triceps'],machpress:['chest','triceps'],smithbench:['chest','triceps'],incbb:['chest','shoulder'],incsmith:['chest','shoulder'],pecdeck:['chest'],dbfly:['chest'],machsp:['shoulder','triceps'],arnold:['shoulder'],machlat:['shoulder'],cableohext:['triceps'],skull:['triceps'],latpull:['lats','biceps'],neutralpull:['lats','biceps'],tbar:['back','lats'],dbrow:['back','lats'],machrow:['back','lats'],dbrevfly:['shoulder','back'],bbcurl:['biceps'],cablecurl:['biceps'],ropehammer:['biceps','forearm'],preacher:['biceps'],spidercurl:['biceps'],smithohp:['shoulder','triceps'],machdip:['chest','triceps'],barpushdown:['triceps'],kickback:['triceps'],kneeraise:['abs'],captain:['abs'],backext:['lowback']});
+Object.assign(HL,{declbench:['chest','triceps'],hammerpress:['chest','triceps'],pushup:['chest','triceps'],incmach:['chest','shoulder'],lowcablefly:['chest'],incdbfly:['chest'],landmine:['shoulder','chest'],seatbbohp:['shoulder','triceps'],leaninlat:['shoulder'],uprightrow:['shoulder','back'],dbskull:['triceps'],ezohext:['triceps'],closebench:['triceps','chest'],chinup:['lats','biceps'],closepull:['lats','biceps'],singlelat:['lats'],pullover:['lats'],singlecablerow:['back','lats'],widecablerow:['back','shoulder'],pendlay:['back','lats'],meadows:['back','lats'],cablerevfly:['shoulder','back'],proneyt:['shoulder','back'],dbcurl:['biceps'],machcurl:['biceps'],bayesian:['biceps'],concentration:['biceps'],crosshammer:['biceps','forearm'],revcurl:['forearm','biceps'],zottman:['biceps','forearm'],benchdip:['triceps','chest'],vbarpushdown:['triceps'],revpushdown:['triceps'],pallof:['abs'],sideplank:['abs'],machcrunch:['abs'],hyper45:['lowback'],goodmorning:['lowback'],negcrunch:['abs'],dbbench:['chest','triceps'],machpress:['chest','triceps'],smithbench:['chest','triceps'],incbb:['chest','shoulder'],incsmith:['chest','shoulder'],pecdeck:['chest'],dbfly:['chest'],machsp:['shoulder','triceps'],arnold:['shoulder'],machlat:['shoulder'],cableohext:['triceps'],skull:['triceps'],latpull:['lats','biceps'],neutralpull:['lats','biceps'],tbar:['back','lats'],dbrow:['back','lats'],machrow:['back','lats'],dbrevfly:['shoulder','back'],bbcurl:['biceps'],cablecurl:['biceps'],ropehammer:['biceps','forearm'],preacher:['biceps'],spidercurl:['biceps'],smithohp:['shoulder','triceps'],machdip:['chest','triceps'],barpushdown:['triceps'],kickback:['triceps'],kneeraise:['abs'],captain:['abs'],backext:['lowback']});
 for(const id in EX)if(!EX[id].st)EX[id].st=1;
 
 /* ---------- Speicher ---------- */
